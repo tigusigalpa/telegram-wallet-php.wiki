@@ -27,6 +27,3 @@ To begin integrating Telegram Wallet Pay into your application, explore the foll
 Wallet Pay is a business platform within the Telegram Wallet ecosystem that enables seamless payment transactions between merchants and customers. By integrating this SDK, you tap into a vast user base, offering them a familiar and secure way to transact using cryptocurrencies.
 
 For more detailed information about the underlying API, refer to the official [Wallet Pay API Documentation](https://docs.wallet.tg/pay/).
-
----
-*Built by [Igor Sazonov](https://github.com/tigusigalpa)*
